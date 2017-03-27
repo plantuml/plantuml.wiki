@@ -14,19 +14,29 @@ Proposed modules for the first refactored version:
 For each module there should be a corresponding ```plantuml-MODULE-x.y.z``` JAR, and for backward compatibility reasons,
 a ```plantuml.jar``` could be provided that includes all (but it's not published to Maven repos)
 
-plantuml-ant
-------------
+### plantuml-ant
+
 Depends on ```plantuml-core``` and ```org.apache.ant```
 
 
-plantuml-core
--------------
+### plantuml-core
+
 No dependencies and contains code that is APL compatible.
 
-plantuml-ditaa
---------------
+### plantuml-ditaa
+
 Depends on ```plantuml-core``` and contains the GPL code. This JAR won't be APL compatible.
 
-plantuml-smetana
-----------------
+### plantuml-smetana
+
 Depends on ```plantuml-core``` and provide the Graphviz port. *(Should be replaced with https://github.com/nidi3/graphviz-java ?)*
+
+Other Dependencies
+------------------
+```plantuml.jar``` seems to depend on other libraries too, but because it makes use of reflection, they not required for the compilation step.
+
+Dependencies:
+ - ```org.apache.batik```
+ - ```ch.braincell.viz```
+ - ```net.sourceforge.jeuclid```
+ - ```org.scilab.forge.jlatexmath```
