@@ -10,6 +10,7 @@ Proposed modules for the first refactored version:
  2. ```plantuml-core```
  3. ```plantuml-ditaa```
  4. ```plantuml-smetana```
+ 5. ```plantuml-ui```
 
 For each module there should be a corresponding ```plantuml-MODULE-x.y.z``` JAR, and for backward compatibility reasons,
 a ```plantuml.jar``` could be provided that includes all (but it's not published to Maven repos)
@@ -30,6 +31,11 @@ Depends on ```plantuml-core``` and contains the GPL code. This JAR won't be APL 
 ### plantuml-smetana
 
 Depends on ```plantuml-core``` and provide the Graphviz port. *(Should be replaced with https://github.com/nidi3/graphviz-java ?)*
+
+### plantuml-ui
+
+Depends on ```plantuml-core``` and provides the user interface (Swing based)
+
 
 Other Dependencies
 ------------------
