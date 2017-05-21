@@ -37,12 +37,22 @@ Depends on ```plantuml-core``` and provide the Graphviz port. *(Should be replac
 Depends on ```plantuml-core``` and provides the user interface (Swing based)
 
 
-Other Dependencies
+Indirect Dependencies
 ------------------
-```plantuml.jar``` seems to depend on other libraries too, but because it makes use of reflection, they not required for the compilation step.
+```plantuml.jar``` seems to depend indirectly on other libraries too, but because it makes use of reflection, they not required for the compilation step.
 
 Dependencies:
  - ```org.apache.batik```
  - ```ch.braincell.viz```
  - ```net.sourceforge.jeuclid```
  - ```org.scilab.forge.jlatexmath```
+
+Sources Instead of Dependencies
+-------------------------------
+
+The sources of the following projects seems to be included directly in the source tree, instead of declaring them as a compile dependency:
+ - ```src/org/stathissideris/ascii2image``` instead of https://github.com/stathissideris/ditaa
+ - ```src/com/google/zxing``` ?
+ - ```src/jcckit``` ?
+ - ```src/com/ctreber/acearth``` ?  http://ctreber.com/projectACearth.html
+ - ```src/com/ctreber/aclib``` ?  http://ctreber.com/projectAClib-ICO.html
