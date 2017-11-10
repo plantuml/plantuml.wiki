@@ -42,17 +42,17 @@ Indirect Dependencies
 ```plantuml.jar``` seems to depend indirectly on other libraries too, but because it makes use of reflection, they not required for the compilation step.
 
 Dependencies:
- - ```org.apache.batik```
- - ```ch.braincell.viz```
- - ```net.sourceforge.jeuclid```
- - ```org.scilab.forge.jlatexmath```
+ - ```org.apache.batik```: [Maven](https://mvnrepository.com/artifact/org.apache.xmlgraphics/batik) ?
+ - ```ch.braincell.viz```: https://github.com/plantuml/vizjs ?
+ - ```net.sourceforge.jeuclid```: doesn't seem to be relevant. Only [AsciiMathOld](https://github.com/plantuml/plantuml/blob/master/src/net/sourceforge/plantuml/math/AsciiMathOld.java) seems to use it but this class isn't used.
+ - ```org.scilab.forge.jlatexmath```: [Maven](https://mvnrepository.com/artifact/org.scilab.forge/jlatexmath/1.0.6)
 
 Sources Instead of Dependencies
 -------------------------------
 
 The sources of the following projects seems to be included directly in the source tree, instead of declaring them as a compile dependency:
  - ```src/org/stathissideris/ascii2image``` instead of https://github.com/stathissideris/ditaa
- - ```src/com/google/zxing``` ?
- - ```src/jcckit``` ?
+ - ```src/com/google/zxing``` instead of https://github.com/zxing/zxing or [Maven](https://mvnrepository.com/artifact/com.google.zxing/javase)
+ - ```src/jcckit``` ? https://sourceforge.net/projects/jcckit/ (no Maven repo found)
  - ```src/com/ctreber/acearth``` ?  http://ctreber.com/projectACearth.html
  - ```src/com/ctreber/aclib``` ?  http://ctreber.com/projectAClib-ICO.html
