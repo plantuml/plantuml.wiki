@@ -1,19 +1,34 @@
 Here is an attempt of Comparison of Emoji or SVG icon pack on PlantUML.
 
 Ref.:
-- https://github.com/plantuml/plantuml/discussions/820
-- https://github.com/plantuml/plantuml/discussions/965
+- [discussions#820](https://github.com/plantuml/plantuml/discussions/820)
+- [discussions#965](https://github.com/plantuml/plantuml/discussions/965)
 
 # OpenIconic
+>[![](http://www.plantuml.com/plantuml/svg/SoWkIImgAStDuSf9J4hDKSXHYEQoASwiIhKoDR2pKIl9ACrDqYqji5EmKKl9JoxDJSqh0R6JyzFjk6Av75BpKe1w0G00)](http://www.plantuml.com/plantuml/uml/SoWkIImgAStDuSf9J4hDKSXHYEQoASwiIhKoDR2pKIl9ACrDqYqji5EmKKl9JoxDJSqh0R6JyzFjk6Av75BpKe1w0G00)
 - Link: https://useiconic.com/open/
 - GitHub: https://github.com/iconic/open-iconic
 - License: Open Iconic's icons are licensed under the [MIT Licence](http://opensource.org/licenses/MIT) and its fonts are under the [Open Font License](http://scripts.sil.org/cms/scripts/page.php?item_id=OFL_web).
 - Style or design: b/w
 - Number of icons: **223**
 - Integration on PlantUML: :heavy_check_mark: Yes
+- PlantUML help: https://plantuml.com/openiconic
+- Minimal example: `<&thumb-up> <&document> <&cog>`
 
+# Unicode
+>[![](http://www.plantuml.com/plantuml/png/SoWkIImgAStDuSf9J4hDKSXHYEQoASwiIhKoDR3xC7z6iyA7-HDxWSJa5eL7isQ-tz7F5Slba9gN0jG20000)](http://www.plantuml.com/plantuml/uml/SoWkIImgAStDuSf9J4hDKSXHYEQoASwiIhKoDR3xC7z6iyA7-HDxWSJa5eL7isQ-tz7F5Slba9gN0jG20000)
+>[![](http://www.plantuml.com/plantuml/svg/SoWkIImgAStDuSf9J4hDKSXHYEQoASwiIhKoDR3xC7z6iyA7-HDxWSJa5eL7isQ-tz7F5Slba9gN0jG20000)](http://www.plantuml.com/plantuml/uml/SoWkIImgAStDuSf9J4hDKSXHYEQoASwiIhKoDR3xC7z6iyA7-HDxWSJa5eL7isQ-tz7F5Slba9gN0jG20000)
+- Link: 
+- GitHub: 
+- License: 
+- Style or design:
+- Number of icons:
+- Integration on PlantUML: :heavy_check_mark: Yes, with `<U+0000>` syntax or unicode char.
+- PlantUML help: https://plantuml.com/en/creole#5d5a654fa7b639a4
+- Minimal example: 😃 👍 📄 ⚙️
 
 # twemoji
+>[![](http://www.plantuml.com/plantuml/svg/SoWkIImgAStDuSf9J4hDKSXHYEQoASwiIhKoDR2piIhEpSn9hRIoKx2nAiaepKqgBYq0SmeIqrFZqnAJC_FIuw52wQc9HLPsNB5S3gbvAK030G00)](http://www.plantuml.com/plantuml/uml/SoWkIImgAStDuSf9J4hDKSXHYEQoASwiIhKoDR2piIhEpSn9hRIoKx2nAiaepKqgBYq0SmeIqrFZqnAJC_FIuw52wQc9HLPsNB5S3gbvAK030G00)
 - Link: https://twemoji.twitter.com
 - GitHub: https://github.com/twitter/twemoji
 - License: Copyright 2019 Twitter, Inc and other contributors / 
@@ -21,7 +36,9 @@ Code licensed under the MIT License: http://opensource.org/licenses/MIT /
 Graphics licensed under CC-BY 4.0: https://creativecommons.org/licenses/by/4.0/
 - Style or design:
 - Number of icons:
-- Integration on PlantUML: ✔ Yes 
+- Integration on PlantUML: :heavy_check_mark: Yes 
+- PlantUML help: https://plantuml.com/en/creole#68305e25f5788db0
+- Minimal example: `<:smiley:> <:thumbsup:> <:page_facing_up:> <:gear:>`
 
 # OpenMoji
 - Link: http://openmoji.org/ and https://hfg-gmuend.github.io/openmoji/
@@ -55,6 +72,8 @@ Tools and most image resources are under the [Apache license, version 2.0](https
 - Style or design:
 - Number of icons:
 - Integration on PlantUML: :heavy_check_mark: Yes / :x: Not yet 
+- PlantUML help:
+- Minimal example:
 
 # Temp
 | Name | License | Style or design | Number of icons | Integration on PlantUML |
